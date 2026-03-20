@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo da Adivinhação 🎮</title>
+
+</head>
+<body>
+<div class="card">
+<div class="container">
+    <h2>🎮 Jogo da Adivinhação</h2>
+    <p>Estou pensando em um número entre 1 e 20.</p>
+    <p>Você tem <span id="tentativas">5</span> tentativas.</p>
+
+    <input type="number" id="palpite" placeholder="Digite seu palpite">
+    <br>
+    <button onclick="verificar()">Chutar</button>
+    <button onclick="iniciarJogo()">🔁 Jogar Novamente</button>
+
+    <p class="mensagem" id="mensagem"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
